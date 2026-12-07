@@ -5,8 +5,8 @@ const sendEmail = async (to, subject, text) => {
   const transporter = nodemailer.createTransport({
     service: "gmail",
     auth: {
-      user: 'abinayajegadeeshwaran@gmail.com', // your gmail
-      pass: 'tkve tklx gkgn dqmq', // your app password
+      user: '', // your gmail
+      pass: '', // your app password
     },
   });
 
